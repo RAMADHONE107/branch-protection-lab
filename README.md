@@ -1,2 +1,3 @@
-# branch-protection-lab
-Disposable public sandbox for authorized branch-protection checks; synthetic data only
+# Lab Proteksi Cabang
+
+Repo publik sementara untuk menguji aturan cabang menggunakan dua akun milik pemiliknya. Hanya data sintetis; tidak ada rahasia atau data produksi.
