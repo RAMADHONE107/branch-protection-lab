@@ -1,0 +1,1 @@
+Penanda sintetis untuk uji perlindungan cabang pada akun milik sendiri. Tidak memuat kredensial, data pribadi, atau data produksi.
